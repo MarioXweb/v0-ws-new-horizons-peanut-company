@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from "lucide-react"
+import { Facebook, Mail, Phone, MapPin } from "lucide-react"
 
 export function Footer() {
   const handleWhatsAppClick = () => {
@@ -28,18 +28,15 @@ export function Footer() {
             <h3 className="text-xl font-bold text-white">WS New Horizons</h3>
             <p className="text-gray-400">Premium peanut processing since 2016, delivering quality and innovation.</p>
             <div className="flex space-x-4">
-              <Link href="#" className="hover:text-[#AD0C12] transition-colors duration-300">
+              <a
+                href="https://www.facebook.com/Peanutswsnh/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[#AD0C12] transition-colors duration-300"
+              >
                 <Facebook size={20} />
                 <span className="sr-only">Facebook</span>
-              </Link>
-              <Link href="#" className="hover:text-[#AD0C12] transition-colors duration-300">
-                <Instagram size={20} />
-                <span className="sr-only">Instagram</span>
-              </Link>
-              <Link href="#" className="hover:text-[#AD0C12] transition-colors duration-300">
-                <Twitter size={20} />
-                <span className="sr-only">Twitter</span>
-              </Link>
+              </a>
             </div>
           </div>
 

@@ -27,15 +27,19 @@ export function Footer() {
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-white">WS New Horizons</h3>
             <p className="text-gray-400">Premium peanut processing since 2016, delivering quality and innovation.</p>
-            <div className="flex space-x-4">
+
+            {/* Enhanced Facebook Button */}
+            <div className="pt-2">
               <a
                 href="https://www.facebook.com/Peanutswsnh/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-[#AD0C12] transition-colors duration-300"
+                className="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg group"
               >
-                <Facebook size={20} />
-                <span className="sr-only">Facebook</span>
+                <div className="bg-white/20 p-2 rounded-full group-hover:bg-white/30 transition-colors">
+                  <Facebook size={20} className="text-white" />
+                </div>
+                <span className="font-medium">Follow us on Facebook</span>
               </a>
             </div>
           </div>

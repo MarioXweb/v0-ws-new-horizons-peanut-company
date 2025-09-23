@@ -3,6 +3,8 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { WhatsAppFloat } from "@/components/whatsapp-float"
+import { Analytics } from "@vercel/analytics/react"
+import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata = {
@@ -17,7 +19,7 @@ export const metadata = {
   robots: "index, follow",
   metadataBase: new URL("https://wsnewhorizons.vercel.app"),
 
-  // Open Graph meta tags for social sharing - FIXED
+  // Open Graph meta tags for social sharing
   openGraph: {
     type: "website",
     locale: "en_ZA",
@@ -28,7 +30,7 @@ export const metadata = {
       "Since 2016, WS New Horizons has delivered trusted peanut blanching, roasting, trading, and peanut butter production with a focus on safety, quality, and innovation.",
     images: [
       {
-        url: "/images/WSNH-Logo-New-2025.jpg", // This will resolve to https://wsnewhorizons.vercel.app/images/WSNH-Logo-New-2025.jpg
+        url: "/images/WSNH-Logo-New-2025.jpg",
         width: 1200,
         height: 630,
         alt: "WS New Horizons Logo - Premium Peanut Processing",
@@ -37,7 +39,7 @@ export const metadata = {
     ],
   },
 
-  // Twitter Card meta tags - FIXED
+  // Twitter Card meta tags
   twitter: {
     card: "summary_large_image",
     site: "@wsnewhorizons",
@@ -45,7 +47,7 @@ export const metadata = {
     title: "WS New Horizons - Premium Peanut Processing",
     description:
       "Since 2016, WS New Horizons has delivered trusted peanut blanching, roasting, trading, and peanut butter production with a focus on safety, quality, and innovation.",
-    images: ["/images/WSNH-Logo-New-2025.jpg"], // This will resolve to the full URL
+    images: ["/images/WSNH-Logo-New-2025.jpg"],
   },
 
   // Additional meta tags
@@ -148,10 +150,13 @@ export default function RootLayout({
       </head>
       <body>
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
-          <Navigation />
-          {children}
-          <Footer />
-          <WhatsAppFloat />
+          <Suspense fallback={null}>
+            <Navigation />
+            {children}
+            <Footer />
+            <WhatsAppFloat />
+            <Analytics />
+          </Suspense>
         </ThemeProvider>
       </body>
     </html>

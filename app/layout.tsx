@@ -15,20 +15,20 @@ export const metadata = {
   creator: "WS New Horizons",
   publisher: "WS New Horizons",
   robots: "index, follow",
-  metadataBase: new URL("https://wsnh.co.za"),
+  metadataBase: new URL("https://wsnewhorizons.vercel.app"),
 
-  // Open Graph meta tags for social sharing
+  // Open Graph meta tags for social sharing - FIXED
   openGraph: {
     type: "website",
     locale: "en_ZA",
-    url: "https://wsnh.co.za",
+    url: "https://wsnewhorizons.vercel.app",
     siteName: "WS New Horizons",
     title: "WS New Horizons - Premium Peanut Processing",
     description:
       "Since 2016, WS New Horizons has delivered trusted peanut blanching, roasting, trading, and peanut butter production with a focus on safety, quality, and innovation.",
     images: [
       {
-        url: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+        url: "/images/WSNH-Logo-New-2025.jpg", // This will resolve to https://wsnewhorizons.vercel.app/images/WSNH-Logo-New-2025.jpg
         width: 1200,
         height: 630,
         alt: "WS New Horizons Logo - Premium Peanut Processing",
@@ -37,7 +37,7 @@ export const metadata = {
     ],
   },
 
-  // Twitter Card meta tags
+  // Twitter Card meta tags - FIXED
   twitter: {
     card: "summary_large_image",
     site: "@wsnewhorizons",
@@ -45,14 +45,14 @@ export const metadata = {
     title: "WS New Horizons - Premium Peanut Processing",
     description:
       "Since 2016, WS New Horizons has delivered trusted peanut blanching, roasting, trading, and peanut butter production with a focus on safety, quality, and innovation.",
-    images: ["https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg"],
+    images: ["/images/WSNH-Logo-New-2025.jpg"], // This will resolve to the full URL
   },
 
   // Additional meta tags
   other: {
     "theme-color": "#AD0C12",
     "msapplication-TileColor": "#AD0C12",
-    "msapplication-TileImage": "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+    "msapplication-TileImage": "/images/WSNH-Logo-New-2025.jpg",
   },
     generator: 'v0.app'
 }
@@ -69,9 +69,9 @@ export default function RootLayout({
     alternateName: "WS New Horizons",
     description:
       "Premium peanut processing company specializing in blanching, roasting, trading, and peanut butter production since 2016.",
-    url: "https://wsnh.co.za",
-    logo: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
-    image: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+    url: "https://wsnewhorizons.vercel.app",
+    logo: "https://wsnewhorizons.vercel.app/images/WSNH-Logo-New-2025.jpg",
+    image: "https://wsnewhorizons.vercel.app/images/WSNH-Logo-New-2025.jpg",
     foundingDate: "2016",
     address: {
       "@type": "PostalAddress",

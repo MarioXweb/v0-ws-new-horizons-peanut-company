@@ -28,10 +28,10 @@ export function Footer() {
             <h3 className="text-xl font-bold text-white">WS New Horizons</h3>
             <p className="text-gray-400">Premium peanut processing since 2016, delivering quality and innovation.</p>
 
-            {/* Simple Round Facebook Icon */}
+            {/* Updated Facebook Link */}
             <div className="pt-2">
               <a
-                href="https://www.facebook.com/Peanutswsnh/"
+                href="https://www.facebook.com/profile.php?id=61581391975801"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center w-10 h-10 bg-blue-600 hover:bg-blue-700 text-white rounded-full transition-all duration-300 hover:scale-110 hover:shadow-lg"

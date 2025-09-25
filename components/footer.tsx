@@ -130,7 +130,17 @@ export function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400 text-sm">
-          <p>&copy; 2016–{new Date().getFullYear()} WS New Horizons (Pty) Ltd. All rights reserved.</p>
+          <p>
+            &copy; 2016–{new Date().getFullYear()} WS New Horizons (Pty) Ltd. All rights reserved. | Designed by{" "}
+            <a
+              href="https://marioxwebsolutions.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#AD0C12] hover:text-[#8A0A0F] transition-colors duration-300 hover:underline"
+            >
+              Mario X Web Solutions
+            </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -10,32 +10,44 @@ import "./globals.css"
 export const metadata = {
   metadataBase: new URL("https://wsnh.co.za"),
   title: {
-    default: "Peanut Butter Production & Contract Packing | WS New Horizons",
+    default: "Peanut Butter Supplier & Manufacturer | Private Label South Africa",
     template: "%s | WS New Horizons",
   },
   description:
-    "WS New Horizons specializes in peanut processing, peanut butter production, and contract packing services in South Africa. FSSC 22000 certified facility offering blanching, roasting, and private-label peanut butter manufacturing.",
+    "We produce high-quality peanut butter, peanuts, and ground nuts, including roasting, blanching, packaging, and private label manufacturing in South Africa. FSSC 22000 certified peanut butter supplier serving wholesalers, retailers, and businesses.",
   keywords: [
-    "peanut butter production",
-    "contract packing",
-    "peanut processing",
-    "peanut blanching",
-    "peanut roasting",
-    "private label peanut butter",
     "peanut butter manufacturer South Africa",
-    "FSSC 22000 certified",
-    "halal peanut butter",
-    "kosher peanut butter",
-    "peanut trading",
-    "food processing South Africa",
-    "peanut butter contract packing",
+    "private label peanut butter",
+    "bulk peanut butter supply",
+    "peanut butter supplier",
+    "ground nuts supplier",
+    "peanuts South Africa",
+    "peanut butter production",
+    "contract packing peanut butter",
+    "peanut processing facility",
+    "peanut blanching services",
+    "peanut roasting South Africa",
+    "wholesale peanut butter",
+    "private label manufacturer",
+    "peanut butter packaging",
+    "FSSC 22000 peanut butter",
+    "halal peanut butter manufacturer",
+    "kosher peanut butter supplier",
+    "peanut butter factory South Africa",
     "commercial peanut processing",
-    "peanut supplier",
-    "blanched peanuts",
-    "roasted peanuts",
     "peanut butter wholesale",
-    "food manufacturing South Africa",
-    "Krugersdorp peanut processing",
+    "groundnut supplier",
+    "groundnut processing",
+    "peanut butter contract manufacturing",
+    "own brand peanut butter",
+    "white label peanut butter",
+    "peanut butter for retailers",
+    "bulk groundnuts",
+    "blanched peanuts supplier",
+    "roasted peanuts wholesale",
+    "peanut trading South Africa",
+    "Gauteng peanut supplier",
+    "Krugersdorp food manufacturer",
   ],
   authors: [{ name: "WS New Horizons", url: "https://wsnh.co.za" }],
   creator: "WS New Horizons",
@@ -56,22 +68,23 @@ export const metadata = {
       "max-snippet": -1,
     },
   },
+  category: "Food Manufacturing",
 
   // Open Graph meta tags for social sharing
   openGraph: {
     type: "website",
     locale: "en_ZA",
     url: "https://wsnh.co.za",
-    siteName: "WS New Horizons",
-    title: "Peanut Butter Production & Contract Packing | WS New Horizons",
+    siteName: "WS New Horizons - Peanut Butter Manufacturer",
+    title: "Peanut Butter Supplier & Manufacturer | Private Label South Africa",
     description:
-      "WS New Horizons specializes in peanut processing, peanut butter production, and contract packing services in South Africa. FSSC 22000 certified facility offering blanching, roasting, and private-label peanut butter manufacturing.",
+      "We produce high-quality peanut butter, peanuts, and ground nuts, including roasting, blanching, packaging, and private label manufacturing in South Africa.",
     images: [
       {
         url: "/images/WSNH-Logo-New-2025.jpg",
         width: 1200,
         height: 630,
-        alt: "WS New Horizons - Premium Peanut Processing & Contract Packing",
+        alt: "WS New Horizons - Premium Peanut Butter Manufacturer & Supplier in South Africa",
         type: "image/jpeg",
       },
     ],
@@ -80,17 +93,15 @@ export const metadata = {
   // Twitter Card meta tags
   twitter: {
     card: "summary_large_image",
-    title: "Peanut Butter Production & Contract Packing | WS New Horizons",
+    title: "Peanut Butter Supplier & Manufacturer | Private Label South Africa",
     description:
-      "WS New Horizons specializes in peanut processing, peanut butter production, and contract packing services in South Africa.",
+      "We produce high-quality peanut butter, peanuts, and ground nuts, including roasting, blanching, packaging, and private label manufacturing in South Africa.",
     images: ["/images/WSNH-Logo-New-2025.jpg"],
   },
 
-  // Verification tags (add your verification codes when you get them)
+  // Verification tags
   verification: {
     google: "your-google-verification-code", // Replace with actual code from Google Search Console
-    // yandex: 'your-yandex-verification-code',
-    // bing: 'your-bing-verification-code',
   },
 
   // Additional meta tags
@@ -98,6 +109,10 @@ export const metadata = {
     "theme-color": "#AD0C12",
     "msapplication-TileColor": "#AD0C12",
     "msapplication-TileImage": "/images/WSNH-Logo-New-2025.jpg",
+    "geo.region": "ZA-GT",
+    "geo.placename": "Krugersdorp",
+    "geo.position": "-26.123456;27.723456",
+    ICBM: "-26.123456, 27.723456",
   },
 
   // Canonical URL
@@ -116,9 +131,9 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "WS New Horizons (Pty) Ltd",
-    alternateName: "WS New Horizons",
+    alternateName: ["WS New Horizons", "WSNH"],
     description:
-      "Premium peanut processing company specializing in peanut butter production, contract packing, blanching, roasting, and trading since 2016.",
+      "Premium peanut butter manufacturer and supplier in South Africa, specializing in private label peanut butter production, contract packing, peanut blanching, roasting, and ground nuts supply since 2016.",
     url: "https://wsnh.co.za",
     logo: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
     image: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
@@ -130,6 +145,11 @@ export default function RootLayout({
       addressRegion: "Gauteng",
       postalCode: "1739",
       addressCountry: "ZA",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: "-26.123456",
+      longitude: "27.723456",
     },
     contactPoint: [
       {
@@ -163,12 +183,13 @@ export default function RootLayout({
       name: "South Africa",
     },
     knowsAbout: [
-      "Peanut Processing",
-      "Peanut Butter Production",
+      "Peanut Butter Manufacturing",
+      "Private Label Production",
       "Contract Packing",
+      "Peanut Processing",
+      "Ground Nuts Supply",
       "Peanut Blanching",
       "Peanut Roasting",
-      "Private Label Manufacturing",
       "Food Safety",
       "FSSC 22000",
       "Halal Certification",
@@ -195,33 +216,47 @@ export default function RootLayout({
       {
         "@type": "Offer",
         itemOffered: {
-          "@type": "Service",
-          name: "Peanut Butter Production",
-          description: "Commercial peanut butter manufacturing with contract packing and private-label services",
+          "@type": "Product",
+          name: "Private Label Peanut Butter",
+          description:
+            "Custom branded peanut butter manufacturing for retailers, wholesalers, and businesses across South Africa",
+          category: "Food Products",
         },
       },
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Peanut Blanching",
-          description: "Industrial peanut blanching services for food-grade applications",
+          name: "Bulk Peanut Butter Supply",
+          description: "Wholesale peanut butter supply for commercial and industrial customers",
+          category: "Food Supply",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Product",
+          name: "Blanched Peanuts",
+          description: "Premium blanched peanuts and ground nuts for food manufacturing and retail",
+          category: "Food Products",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Product",
+          name: "Roasted Peanuts",
+          description: "High-quality roasted peanuts and ground nuts with custom roast profiles",
+          category: "Food Products",
         },
       },
       {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Peanut Roasting",
-          description: "Commercial peanut roasting with customizable roast profiles",
-        },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Peanut Trading",
-          description: "Supply of high-quality peanuts for commercial and industrial use",
+          name: "Contract Packing Services",
+          description: "Professional contract packing and packaging services for peanut butter and ground nuts",
+          category: "Food Services",
         },
       },
     ],

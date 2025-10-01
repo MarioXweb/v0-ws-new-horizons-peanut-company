@@ -46,44 +46,44 @@ export default function HomePage() {
     {
       name: "FSSC 22000 Version 6",
       image: "/certs/fssc.png",
-      alt: "FSSC 22000 Version 6 Certification",
+      alt: "FSSC 22000 Version 6 Food Safety Certification for Peanut Butter Manufacturing",
       link: "/certifications/fssc",
     },
     {
       name: "Halal Certified",
       image: "/certs/halal.png",
-      alt: "Halal Certification",
+      alt: "Halal Certified Peanut Butter and Ground Nuts Supplier",
       link: "/certifications/halal",
     },
     {
       name: "Kosher Certified",
       image: "/certs/kosher.png",
-      alt: "Kosher Certification",
+      alt: "Kosher Certified Peanut Butter Manufacturer South Africa",
       link: "/certifications/kosher",
     },
   ]
 
-  // FAQ Data
+  // FAQ Data - Updated with SEO-focused questions
   const faqData = [
     {
-      question: "Do you export internationally?",
+      question: "Do you manufacture private label peanut butter?",
       answer:
-        "Yes, we export our premium peanut products to various countries. We have experience in international logistics and can handle all necessary documentation and certifications for export.",
+        "Yes, we specialize in private label peanut butter manufacturing for retailers, wholesalers, and businesses across South Africa. We offer contract packing services and can produce peanut butter under your own brand with confidence in our quality and food safety standards.",
     },
     {
-      question: "Can we use our own label?",
+      question: "Can you supply bulk peanut butter and ground nuts?",
       answer:
-        "We offer contract packing services and can produce peanut butter under your own brand. We provide private-label packaging solutions with confidence in our quality and food safety standards.",
+        "We supply bulk peanut butter, blanched peanuts, roasted peanuts, and ground nuts for commercial and industrial customers. We handle large orders and can customize products to meet your specific requirements.",
     },
     {
-      question: "What are your lead times?",
+      question: "What certifications do you have for peanut butter production?",
       answer:
-        "Lead times vary depending on the product and quantity. Contact us for specific timing on your requirements.",
+        "Our peanut butter manufacturing facility is FSSC 22000 Version 6 certified, Halal certified, and Kosher certified. We maintain an onsite laboratory for quality testing including Aflatoxins, FFA, and Peroxide Values to ensure the highest food safety standards.",
     },
     {
-      question: "What certifications do you have?",
+      question: "Do you export peanut butter and ground nuts internationally?",
       answer:
-        "We maintain FSSC 22000 Version 6, Halal, and Kosher certifications. Our facility also has an onsite laboratory for quality testing including Aflatoxins, FFA, and Peroxide Values.",
+        "Yes, we export our premium peanut butter, peanuts, and ground nuts to various countries. We have experience in international logistics and can handle all necessary documentation and certifications for export.",
     },
   ]
 
@@ -98,7 +98,7 @@ export default function HomePage() {
         <div className="absolute inset-0">
           <Image
             src="/images/behind-logo.jpg"
-            alt="Premium Peanuts Background"
+            alt="Premium Peanut Butter Manufacturing Facility - WS New Horizons South Africa"
             fill
             className="object-cover"
             priority
@@ -113,7 +113,7 @@ export default function HomePage() {
               transition={{ duration: 0.8 }}
               className="text-5xl md:text-7xl font-bold mb-8 text-white drop-shadow-lg"
             >
-              Welcome to WS New Horizons
+              Peanut Butter Manufacturer & Supplier
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -121,8 +121,7 @@ export default function HomePage() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-xl md:text-2xl mb-8 text-white drop-shadow-md"
             >
-              Producers of premium peanut butters and spreads, with expert blanching and roasting services for all your
-              peanut needs.
+              Private Label Peanut Butter Production, Bulk Supply & Contract Packing Services in South Africa
             </motion.p>
           </div>
         </div>
@@ -137,10 +136,14 @@ export default function HomePage() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-8 text-[#AD0C12]">About WS New Horizons</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-8 text-[#AD0C12]">
+              Leading Peanut Butter Manufacturer in South Africa
+            </h2>
             <p className="text-lg md:text-xl leading-relaxed text-gray-700 mb-8">
-              Our state-of-the-art processing facility specializes in peanut butter and peanut spread production. We
-              also offer trading and peanut blanching and roasting.
+              WS New Horizons specializes in high-quality peanut butter production, private label manufacturing, and
+              bulk ground nuts supply. Our state-of-the-art FSSC 22000 certified facility offers contract packing,
+              peanut blanching, and roasting services for wholesalers, retailers, and food businesses across South
+              Africa.
             </p>
             <Link href="/about">
               <Button
@@ -148,7 +151,7 @@ export default function HomePage() {
                 size="lg"
                 className="border-[#AD0C12] text-[#AD0C12] hover:bg-[#AD0C12] hover:text-white px-8 py-3 font-semibold bg-transparent"
               >
-                Read Full Story <ArrowRight className="ml-2 h-5 w-5" />
+                Learn More About Our Facility <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </Link>
           </motion.div>
@@ -165,42 +168,47 @@ export default function HomePage() {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">Our Services</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">
+              Peanut Butter & Ground Nuts Supply Services
+            </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-              Comprehensive peanut processing services with state-of-the-art equipment and a focus on quality, safety,
-              and innovation.
+              Comprehensive peanut processing, manufacturing, and supply services for businesses across South Africa
             </p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               {
-                title: "Peanut Butter Production",
+                title: "Private Label Peanut Butter",
                 description:
-                  "Modern peanut butter production facility with contract packing services for private-label solutions.",
+                  "Custom branded peanut butter manufacturing with contract packing services for retailers and wholesalers.",
                 image: "/images/peanut-butter-production-facility.jpg",
                 link: "/services",
+                alt: "Private Label Peanut Butter Manufacturing and Contract Packing Facility",
               },
               {
-                title: "Peanut Roasting",
+                title: "Roasted Peanuts Supply",
                 description:
-                  "Industrial-grade roasting equipment that brings out optimal flavor profiles with consistent results.",
+                  "High-quality roasted peanuts and ground nuts with customizable roast profiles for your business needs.",
                 image: "/images/peanut-roasting-facility.jpg",
                 link: "/services",
+                alt: "Roasted Peanuts and Ground Nuts Wholesale Supply",
               },
               {
-                title: "Peanut Blanching",
+                title: "Blanched Peanuts & Ground Nuts",
                 description:
-                  "State-of-the-art blanching facility delivering clean, skinless peanut splits with precision and consistency.",
+                  "Premium blanched peanuts and ground nuts supply with state-of-the-art processing equipment.",
                 image: "/images/peanut-blanching-facility.jpg",
                 link: "/services",
+                alt: "Blanched Peanuts and Ground Nuts Processing and Supply",
               },
               {
-                title: "Peanut Trading",
+                title: "Peanuts & Ground Nuts Trading",
                 description:
-                  "Sourcing and supplying high-quality peanuts to meet your specific needs with competitive pricing.",
+                  "Sourcing and supplying high-quality peanuts and ground nuts to meet your specific needs with competitive pricing.",
                 image: "/images/peanut-trading-truck.jpg",
                 link: "/services",
+                alt: "Peanuts and Ground Nuts Trading, Distribution and Bulk Supply",
               },
             ].map((service, idx) => (
               <motion.div
@@ -212,7 +220,7 @@ export default function HomePage() {
                 className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 hover:transform hover:scale-105"
               >
                 <div className="relative h-48 bg-gray-100">
-                  <Image src={service.image || "/placeholder.svg"} alt={service.title} fill className="object-cover" />
+                  <Image src={service.image || "/placeholder.svg"} alt={service.alt} fill className="object-cover" />
                   <div className="absolute inset-0 bg-black/20"></div>
                 </div>
                 <div className="p-6">
@@ -244,28 +252,34 @@ export default function HomePage() {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">Our Premium Products</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">
+              Premium Peanut Butter & Ground Nuts Products
+            </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-              Discover our range of high-quality peanut products, crafted with care and precision.
+              Discover our range of high-quality peanut butter, peanuts, and ground nuts products, crafted with care and
+              precision
             </p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {[
               {
-                name: "Peanut Butter Production",
-                description: "Smooth and crunchy peanut butter — locally produced and available in your own brand.",
+                name: "Private Label Peanut Butter",
+                description: "Custom branded smooth and crunchy peanut butter for retailers and wholesalers",
                 image: "/images/peanut-butter-splash.png",
+                alt: "Private Label Peanut Butter Manufacturing - Smooth and Crunchy Varieties",
               },
               {
-                name: "Premium Blanched Peanuts",
-                description: "High-quality blanched peanuts for commercial use",
+                name: "Blanched Ground Nuts",
+                description: "Premium blanched peanuts and ground nuts for commercial food manufacturing",
                 image: "/images/blanched-peanuts.jpg",
+                alt: "Blanched Peanuts and Ground Nuts for Commercial Supply",
               },
               {
-                name: "Roasted Peanuts",
-                description: "Perfectly roasted peanuts with rich flavor and crunch",
+                name: "Roasted Ground Nuts",
+                description: "Perfectly roasted peanuts and ground nuts with rich flavor and premium quality",
                 image: "/images/roasted-peanuts.jpg",
+                alt: "Roasted Peanuts and Ground Nuts Wholesale Supply",
               },
             ].map((product, idx) => (
               <motion.div
@@ -285,7 +299,7 @@ export default function HomePage() {
                   <motion.div whileHover={{ scale: 1.05, rotate: 1 }} transition={{ duration: 0.3 }}>
                     <Image
                       src={product.image || "/placeholder.svg"}
-                      alt={product.name}
+                      alt={product.alt}
                       width={200}
                       height={200}
                       className="object-contain"
@@ -314,10 +328,11 @@ export default function HomePage() {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">Onsite Laboratory</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">
+              Quality Control & Food Safety Testing
+            </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-              Our dedicated onsite laboratory ensures the highest quality standards through comprehensive testing and
-              analysis.
+              Our onsite laboratory ensures the highest quality standards for all peanut butter and ground nuts products
             </p>
           </motion.div>
 
@@ -331,7 +346,7 @@ export default function HomePage() {
             >
               <Image
                 src="/images/onsite-laboratory.jpg"
-                alt="WS New Horizons Onsite Laboratory"
+                alt="FSSC 22000 Certified Onsite Laboratory for Peanut Butter Quality Testing"
                 fill
                 className="object-cover"
               />
@@ -346,11 +361,12 @@ export default function HomePage() {
               className="space-y-6"
             >
               <div>
-                <h3 className="text-2xl font-bold mb-4 text-[#AD0C12]">Advanced Testing Capabilities</h3>
+                <h3 className="text-2xl font-bold mb-4 text-[#AD0C12]">Advanced Testing for Food Safety</h3>
                 <p className="text-gray-700 text-lg leading-relaxed mb-6">
-                  To uphold the safety and integrity of our products, we maintain a fully equipped onsite laboratory for
-                  aflatoxin testing, while partnering with accredited external laboratories like PPECB and Bureau
-                  Veritas for comprehensive quality analysis including FFA and Peroxide Value testing.
+                  To uphold the safety and integrity of our peanut butter and ground nuts products, we maintain a fully
+                  equipped onsite laboratory for aflatoxin testing, while partnering with accredited external
+                  laboratories like PPECB and Bureau Veritas for comprehensive quality analysis including FFA and
+                  Peroxide Value testing.
                 </p>
               </div>
 
@@ -359,12 +375,12 @@ export default function HomePage() {
                   {
                     title: "Aflatoxin Testing",
                     description:
-                      "Comprehensive onsite screening for aflatoxin contamination to ensure food safety compliance.",
+                      "Comprehensive onsite screening for aflatoxin contamination to ensure food safety compliance for all peanut butter and ground nuts.",
                   },
                   {
                     title: "External Lab Partnership",
                     description:
-                      "FFA and Peroxide Value testing conducted through accredited labs like PPECB and Bureau Veritas.",
+                      "FFA and Peroxide Value testing conducted through accredited labs like PPECB and Bureau Veritas for quality assurance.",
                   },
                 ].map((test, idx) => (
                   <motion.div
@@ -395,9 +411,10 @@ export default function HomePage() {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">Our Certifications</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">Certified Peanut Butter Manufacturer</h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-              We maintain the highest standards of quality and safety through internationally recognized certifications.
+              We maintain the highest standards of quality and food safety through internationally recognized
+              certifications for peanut butter and ground nuts production
             </p>
           </motion.div>
 
@@ -447,8 +464,13 @@ export default function HomePage() {
             transition={{ duration: 0.5 }}
             className="text-center mb-16"
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">Frequently Asked Questions</h2>
-            <p className="text-lg text-gray-700">Get answers to common questions about our services and products.</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#AD0C12]">
+              Frequently Asked Questions About Our Peanut Butter Supply
+            </h2>
+            <p className="text-lg text-gray-700">
+              Get answers to common questions about our peanut butter manufacturing, bulk supply, and private label
+              services
+            </p>
           </motion.div>
 
           <div className="space-y-4">
@@ -489,7 +511,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Call-To-Action Section - Updated to link to /quote */}
+      {/* Call-To-Action Section */}
       <section className="py-20 px-6 bg-[#AD0C12] text-white">
         <div className="max-w-4xl mx-auto text-center">
           <motion.div
@@ -498,9 +520,10 @@ export default function HomePage() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready to Experience Premium Quality?</h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready for Premium Peanut Butter Supply?</h2>
             <p className="text-xl mb-10 opacity-90 max-w-2xl mx-auto">
-              Contact us today to request samples or discuss how our products can meet your specific needs.
+              Contact us today for bulk peanut butter supply, private label manufacturing, or to discuss how our
+              products and services can meet your business needs.
             </p>
 
             <div className="flex justify-center">
@@ -509,7 +532,7 @@ export default function HomePage() {
                   size="lg"
                   className="bg-white text-[#AD0C12] px-8 py-4 text-lg font-semibold shadow-xl hover:shadow-2xl transition-all duration-300"
                 >
-                  Get a Quote
+                  Get a Quote for Bulk Supply
                 </Button>
               </Link>
             </div>
@@ -517,7 +540,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Contact CTA Section - Updated with Wayne Strydom */}
+      {/* Contact CTA Section */}
       <section className="py-16 px-6 bg-gray-900 text-white">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-4 gap-6 max-w-5xl mx-auto">
@@ -526,6 +549,7 @@ export default function HomePage() {
               <button
                 onClick={() => window.open("tel:0106016084", "_blank")}
                 className="bg-blue-500 hover:bg-blue-600 text-white p-4 rounded-full mb-4 mx-auto block transition-all duration-300 hover:scale-110"
+                aria-label="Call WS New Horizons for Peanut Butter Supply"
               >
                 <Phone className="h-8 w-8" />
               </button>
@@ -543,10 +567,11 @@ export default function HomePage() {
               <button
                 onClick={handleSalesEmailClick}
                 className="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full mb-4 mx-auto block transition-all duration-300 hover:scale-110"
+                aria-label="Email Sales Team for Bulk Peanut Butter Orders"
               >
                 <Mail className="h-8 w-8" />
               </button>
-              <h3 className="text-lg font-semibold mb-2">Sales Team</h3>
+              <h3 className="text-lg font-semibold mb-2">Bulk Orders & Sales</h3>
               <button
                 onClick={handleSalesEmailClick}
                 className="text-white hover:text-green-200 transition-colors underline block mx-auto"
@@ -560,6 +585,7 @@ export default function HomePage() {
               <button
                 onClick={handleEmailClick}
                 className="bg-white/20 hover:bg-white/30 text-white p-4 rounded-full mb-4 mx-auto block transition-all duration-300 hover:scale-110"
+                aria-label="Email WS New Horizons for General Inquiries"
               >
                 <Mail className="h-8 w-8" />
               </button>
@@ -574,10 +600,11 @@ export default function HomePage() {
               <button
                 onClick={handleAddressClick}
                 className="bg-white/20 hover:bg-white/30 text-white p-4 rounded-full mb-4 mx-auto block transition-all duration-300 hover:scale-110"
+                aria-label="Get Directions to WS New Horizons Peanut Butter Factory"
               >
                 <MapPin className="h-8 w-8" />
               </button>
-              <h3 className="text-lg font-semibold mb-2">Visit Us</h3>
+              <h3 className="text-lg font-semibold mb-2">Visit Our Factory</h3>
               <button
                 onClick={handleAddressClick}
                 className="text-white hover:text-yellow-200 transition-colors underline"
@@ -593,8 +620,8 @@ export default function HomePage() {
       <section className="py-12 px-6 bg-gray-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-8">
-            <h2 className="text-2xl font-bold text-[#AD0C12] mb-4">Find Us</h2>
-            <p className="text-gray-600">Visit our facility in Krugersdorp</p>
+            <h2 className="text-2xl font-bold text-[#AD0C12] mb-4">Visit Our Peanut Butter Manufacturing Facility</h2>
+            <p className="text-gray-600">Located in Krugersdorp, Gauteng, South Africa</p>
           </div>
 
           <div className="relative bg-gray-200 h-[400px] rounded-xl overflow-hidden shadow-lg">
@@ -607,7 +634,7 @@ export default function HomePage() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="WS New Horizons Location"
+                title="WS New Horizons Peanut Butter Manufacturing Facility Location - Krugersdorp, South Africa"
                 className="rounded-xl"
               />
             </div>

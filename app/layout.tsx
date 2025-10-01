@@ -8,32 +8,70 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata = {
-  title: "WS New Horizons - Premium Peanut Processing",
+  metadataBase: new URL("https://wsnh.co.za"),
+  title: {
+    default: "Peanut Butter Production & Contract Packing | WS New Horizons",
+    template: "%s | WS New Horizons",
+  },
   description:
-    "Since 2016, WS New Horizons has delivered trusted peanut blanching, roasting, trading, and peanut butter production with a focus on safety, quality, and innovation.",
-  keywords:
-    "peanut processing, peanut blanching, peanut roasting, peanut butter production, food safety, FSSC 22000, halal, kosher, South Africa",
-  authors: [{ name: "WS New Horizons" }],
+    "WS New Horizons specializes in peanut processing, peanut butter production, and contract packing services in South Africa. FSSC 22000 certified facility offering blanching, roasting, and private-label peanut butter manufacturing.",
+  keywords: [
+    "peanut butter production",
+    "contract packing",
+    "peanut processing",
+    "peanut blanching",
+    "peanut roasting",
+    "private label peanut butter",
+    "peanut butter manufacturer South Africa",
+    "FSSC 22000 certified",
+    "halal peanut butter",
+    "kosher peanut butter",
+    "peanut trading",
+    "food processing South Africa",
+    "peanut butter contract packing",
+    "commercial peanut processing",
+    "peanut supplier",
+    "blanched peanuts",
+    "roasted peanuts",
+    "peanut butter wholesale",
+    "food manufacturing South Africa",
+    "Krugersdorp peanut processing",
+  ],
+  authors: [{ name: "WS New Horizons", url: "https://wsnh.co.za" }],
   creator: "WS New Horizons",
   publisher: "WS New Horizons",
-  robots: "index, follow",
-  metadataBase: new URL("https://wsnewhorizons.vercel.app"),
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 
   // Open Graph meta tags for social sharing
   openGraph: {
     type: "website",
     locale: "en_ZA",
-    url: "https://wsnewhorizons.vercel.app",
+    url: "https://wsnh.co.za",
     siteName: "WS New Horizons",
-    title: "WS New Horizons - Premium Peanut Processing",
+    title: "Peanut Butter Production & Contract Packing | WS New Horizons",
     description:
-      "Since 2016, WS New Horizons has delivered trusted peanut blanching, roasting, trading, and peanut butter production with a focus on safety, quality, and innovation.",
+      "WS New Horizons specializes in peanut processing, peanut butter production, and contract packing services in South Africa. FSSC 22000 certified facility offering blanching, roasting, and private-label peanut butter manufacturing.",
     images: [
       {
         url: "/images/WSNH-Logo-New-2025.jpg",
         width: 1200,
         height: 630,
-        alt: "WS New Horizons Logo - Premium Peanut Processing",
+        alt: "WS New Horizons - Premium Peanut Processing & Contract Packing",
         type: "image/jpeg",
       },
     ],
@@ -42,12 +80,17 @@ export const metadata = {
   // Twitter Card meta tags
   twitter: {
     card: "summary_large_image",
-    site: "@wsnewhorizons",
-    creator: "@wsnewhorizons",
-    title: "WS New Horizons - Premium Peanut Processing",
+    title: "Peanut Butter Production & Contract Packing | WS New Horizons",
     description:
-      "Since 2016, WS New Horizons has delivered trusted peanut blanching, roasting, trading, and peanut butter production with a focus on safety, quality, and innovation.",
+      "WS New Horizons specializes in peanut processing, peanut butter production, and contract packing services in South Africa.",
     images: ["/images/WSNH-Logo-New-2025.jpg"],
+  },
+
+  // Verification tags (add your verification codes when you get them)
+  verification: {
+    google: "your-google-verification-code", // Replace with actual code from Google Search Console
+    // yandex: 'your-yandex-verification-code',
+    // bing: 'your-bing-verification-code',
   },
 
   // Additional meta tags
@@ -55,6 +98,11 @@ export const metadata = {
     "theme-color": "#AD0C12",
     "msapplication-TileColor": "#AD0C12",
     "msapplication-TileImage": "/images/WSNH-Logo-New-2025.jpg",
+  },
+
+  // Canonical URL
+  alternates: {
+    canonical: "https://wsnh.co.za",
   },
     generator: 'v0.app'
 }
@@ -70,10 +118,10 @@ export default function RootLayout({
     name: "WS New Horizons (Pty) Ltd",
     alternateName: "WS New Horizons",
     description:
-      "Premium peanut processing company specializing in blanching, roasting, trading, and peanut butter production since 2016.",
-    url: "https://wsnewhorizons.vercel.app",
-    logo: "https://wsnewhorizons.vercel.app/images/WSNH-Logo-New-2025.jpg",
-    image: "https://wsnewhorizons.vercel.app/images/WSNH-Logo-New-2025.jpg",
+      "Premium peanut processing company specializing in peanut butter production, contract packing, blanching, roasting, and trading since 2016.",
+    url: "https://wsnh.co.za",
+    logo: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+    image: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
     foundingDate: "2016",
     address: {
       "@type": "PostalAddress",
@@ -93,8 +141,8 @@ export default function RootLayout({
       },
       {
         "@type": "ContactPoint",
-        email: "info@wsnh.co.za",
-        contactType: "customer service",
+        email: "sales@wsnh.co.za",
+        contactType: "sales",
         availableLanguage: "English",
       },
     ],
@@ -116,9 +164,11 @@ export default function RootLayout({
     },
     knowsAbout: [
       "Peanut Processing",
+      "Peanut Butter Production",
+      "Contract Packing",
       "Peanut Blanching",
       "Peanut Roasting",
-      "Peanut Butter Production",
+      "Private Label Manufacturing",
       "Food Safety",
       "FSSC 22000",
       "Halal Certification",
@@ -139,6 +189,40 @@ export default function RootLayout({
         "@type": "EducationalOccupationalCredential",
         name: "Kosher Certification",
         credentialCategory: "Religious Dietary Certification",
+      },
+    ],
+    makesOffer: [
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Peanut Butter Production",
+          description: "Commercial peanut butter manufacturing with contract packing and private-label services",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Peanut Blanching",
+          description: "Industrial peanut blanching services for food-grade applications",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Peanut Roasting",
+          description: "Commercial peanut roasting with customizable roast profiles",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Peanut Trading",
+          description: "Supply of high-quality peanuts for commercial and industrial use",
+        },
       },
     ],
   }

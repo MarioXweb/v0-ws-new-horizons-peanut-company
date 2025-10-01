@@ -1,0 +1,97 @@
+{
+  "redirects": [
+    {
+      "source": "/offering",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/offerings",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/aboutus",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/contactus",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/get-quote",
+      "destination": "/quote",
+      "permanent": true
+    },
+    {
+      "source": "/request-quote",
+      "destination": "/quote",
+      "permanent": true
+    },
+    {
+      "source": "/products",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/product",
+      "destination": "/services",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}

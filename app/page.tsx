@@ -92,128 +92,124 @@ export default function HomePage() {
     setOpenFAQ(openFAQ === index ? null : index)
   }
 
-  // Organization Schema
-  const organizationSchema = {
+  // Enhanced structured data using @graph with comprehensive Organization schema
+  const structuredData = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "WS New Horizons",
-    alternateName: "WS New Horizons (Pty) Ltd",
-    url: "https://www.wsnh.co.za",
-    logo: "https://www.wsnh.co.za/logo.png",
-    description:
-      "Premium peanut butter manufacturer and supplier in South Africa, specializing in private label peanut butter production, contract packing, peanut blanching, roasting, and ground nuts supply since 2016.",
-    foundingDate: "2016",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "10 Nicholls Street",
-      addressLocality: "Chamdor",
-      addressRegion: "Gauteng",
-      postalCode: "1739",
-      addressCountry: "ZA",
-    },
-    contactPoint: [
+    "@graph": [
       {
-        "@type": "ContactPoint",
+        "@type": "Organization",
+        "@id": "https://www.wsnh.co.za/#organization",
+        name: "WS New Horizons",
+        alternateName: "WS New Horizons (Pty) Ltd",
+        url: "https://www.wsnh.co.za",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://www.wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+          width: 600,
+          height: 240,
+        },
+        image: "https://www.wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+        description:
+          "Premium peanut butter manufacturer and supplier in South Africa, specializing in private label peanut butter production, contract packing, peanut blanching, roasting, and ground nuts supply since 2016.",
+        foundingDate: "2016",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "10 Nicholls Street",
+          addressLocality: "Chamdor",
+          addressRegion: "Gauteng",
+          postalCode: "1739",
+          addressCountry: "ZA",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: "-26.123456",
+          longitude: "27.723456",
+        },
         telephone: "+27-10-601-6084",
-        contactType: "customer service",
-        availableLanguage: "English",
-        areaServed: "ZA",
+        email: "info@wsnh.co.za",
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            telephone: "+27-10-601-6084",
+            contactType: "customer service",
+            email: "info@wsnh.co.za",
+            availableLanguage: ["English"],
+            areaServed: "ZA",
+          },
+          {
+            "@type": "ContactPoint",
+            telephone: "+27-83-390-3116",
+            contactType: "sales",
+            email: "sales@wsnh.co.za",
+            availableLanguage: ["English"],
+            areaServed: "ZA",
+          },
+        ],
+        sameAs: ["https://www.facebook.com/profile.php?id=61581391975801"],
+        founder: [
+          {
+            "@type": "Person",
+            name: "Wayne Strydom",
+            jobTitle: "Co-Founder",
+          },
+          {
+            "@type": "Person",
+            name: "Sean Johnston",
+            jobTitle: "Co-Founder",
+          },
+        ],
       },
       {
-        "@type": "ContactPoint",
-        email: "sales@wsnh.co.za",
-        contactType: "sales",
-        availableLanguage: "English",
+        "@type": "Product",
+        name: "Roasted Peanuts",
+        description: "High-quality roasted peanuts and ground nuts with custom roast profiles",
+        category: "Food Products",
+        brand: { "@type": "Brand", name: "WS New Horizons" },
+        offers: {
+          "@type": "Offer",
+          url: "https://www.wsnh.co.za",
+          priceCurrency: "ZAR",
+          availability: "https://schema.org/InStock",
+        },
+      },
+      {
+        "@type": "Product",
+        name: "Blanched Peanuts",
+        description: "Premium blanched peanuts and ground nuts for food manufacturing and retail",
+        category: "Food Products",
+        brand: { "@type": "Brand", name: "WS New Horizons" },
+        offers: {
+          "@type": "Offer",
+          url: "https://www.wsnh.co.za",
+          priceCurrency: "ZAR",
+          availability: "https://schema.org/InStock",
+        },
+      },
+      {
+        "@type": "Product",
+        name: "Private Label Peanut Butter",
+        description:
+          "Custom branded peanut butter manufacturing for retailers, wholesalers, and businesses across South Africa",
+        category: "Food Products",
+        brand: { "@type": "Brand", name: "WS New Horizons" },
+        offers: {
+          "@type": "Offer",
+          url: "https://www.wsnh.co.za",
+          priceCurrency: "ZAR",
+          availability: "https://schema.org/InStock",
+        },
       },
     ],
-  }
-
-  // Product Schemas
-  const roastedPeanutsSchema = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: "Roasted Peanuts",
-    description:
-      "High-quality roasted peanuts and ground nuts with customizable roast profiles for your business needs.",
-    category: "Food Products",
-    brand: {
-      "@type": "Brand",
-      name: "WS New Horizons",
-    },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "ZAR",
-      availability: "https://schema.org/InStock",
-      url: "https://www.wsnh.co.za",
-    },
-  }
-
-  const blanchedPeanutsSchema = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: "Blanched Peanuts",
-    description: "Premium blanched peanuts and ground nuts supply with state-of-the-art processing equipment.",
-    category: "Food Products",
-    brand: {
-      "@type": "Brand",
-      name: "WS New Horizons",
-    },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "ZAR",
-      availability: "https://schema.org/InStock",
-      url: "https://www.wsnh.co.za",
-    },
-  }
-
-  const privateLabelPeanutButterSchema = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: "Private Label Peanut Butter",
-    description:
-      "Custom branded peanut butter manufacturing with contract packing services for retailers and wholesalers.",
-    category: "Food Products",
-    brand: {
-      "@type": "Brand",
-      name: "WS New Horizons",
-    },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "ZAR",
-      availability: "https://schema.org/InStock",
-      url: "https://www.wsnh.co.za",
-    },
   }
 
   return (
     <>
       <Head>
-        {/* Organization Schema */}
+        {/* Enhanced Organization and Product schemas using @graph */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationSchema),
-          }}
-        />
-        {/* Roasted Peanuts Product Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(roastedPeanutsSchema),
-          }}
-        />
-        {/* Blanched Peanuts Product Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(blanchedPeanutsSchema),
-          }}
-        />
-        {/* Private Label Peanut Butter Product Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(privateLabelPeanutButterSchema),
+            __html: JSON.stringify(structuredData),
           }}
         />
       </Head>

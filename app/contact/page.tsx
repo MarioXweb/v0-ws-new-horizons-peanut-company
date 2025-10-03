@@ -50,19 +50,19 @@ export default function ContactPage() {
       if (response.ok) {
         setFormStatus({
           success: true,
-          message: "🥜 Thank you for spreading the word! We'll get back to you soon.",
+          message: "🥜 Thank you for your message! We'll get back to you soon.",
         })
         form.reset()
       } else {
         setFormStatus({
           success: false,
-          message: "❌ Oops! Something went wrong. Please try again.",
+          message: "❌ Oops! Something went wrong. Please try again or contact us directly.",
         })
       }
     } catch (error) {
       setFormStatus({
         success: false,
-        message: "❌ Oops! Something went wrong. Please try again.",
+        message: "❌ Network error. Please check your connection and try again.",
       })
     } finally {
       setIsSubmitting(false)
@@ -74,7 +74,12 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section className="relative w-full h-[600px]">
         <div className="absolute inset-0">
-          <Image src="/images/behind-logo.jpg" alt="Peanuts Background" fill className="object-cover" />
+          <Image
+            src="/images/behind-logo.jpg"
+            alt="Contact WS New Horizons - Peanut Butter Manufacturer"
+            fill
+            className="object-cover"
+          />
         </div>
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="relative z-10 h-full flex items-center justify-center">
@@ -93,7 +98,7 @@ export default function ContactPage() {
               transition={{ duration: 0.8, delay: 0.3 }}
               className="text-lg text-white drop-shadow-md"
             >
-              Have questions or want to learn more about our services? We'd love to hear from you. Reach out to our team
+              Have questions about our peanut butter manufacturing or bulk supply? We'd love to hear from you. Reach out
               using the contact information below or fill out the form.
             </motion.p>
           </div>
@@ -122,7 +127,7 @@ export default function ContactPage() {
                         10 Nicholls Street, Chamdor, Krugersdorp
                         <ExternalLink className="h-4 w-4 ml-2 opacity-0 group-hover:opacity-100 transition-opacity" />
                       </button>
-                      <p className="text-gray-500 text-sm mt-1">Click to view on Google Maps</p>
+                      <p className="text-gray-500 text-sm mt-1">Click for directions</p>
                     </div>
                   </div>
                 </div>
@@ -144,7 +149,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                {/* Sales Team Card with Wayne */}
+                {/* Sales Team Card */}
                 <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
                   <div className="flex items-start">
                     <MessageCircle className="h-6 w-6 text-[#AD0C12] mr-4 mt-1 flex-shrink-0" />
@@ -211,7 +216,7 @@ export default function ContactPage() {
                   className="bg-green-500 hover:bg-green-600 text-white flex items-center gap-2"
                 >
                   <MessageCircle className="h-4 w-4" />
-                  Chat Sales Team
+                  Chat on WhatsApp
                 </Button>
                 <Button
                   onClick={handleEmailClick}

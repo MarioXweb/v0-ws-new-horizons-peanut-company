@@ -8,7 +8,7 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // Old website URLs
+      // Old website URLs - DO NOT redirect /contact to /contact
       {
         source: '/offering',
         destination: '/services',
@@ -45,6 +45,7 @@ const nextConfig = {
         destination: '/about',
         permanent: true,
       },
+      // Only redirect OLD contact page URLs, not /contact itself
       {
         source: '/contact-us',
         destination: '/contact',
@@ -73,18 +74,6 @@ const nextConfig = {
       {
         source: '/product',
         destination: '/services',
-        permanent: true,
-      },
-      // Catch-all for any other old pages - redirect to homepage
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'www.wsnh.co.za',
-          },
-        ],
-        destination: 'https://wsnh.co.za/:path*',
         permanent: true,
       },
     ]

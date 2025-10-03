@@ -27,6 +27,14 @@ export default function AboutClientPage() {
             >
               About WS New Horizons (Pty) Ltd
             </motion.h1>
+            <motion.h2
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              className="text-2xl md:text-3xl font-semibold mb-6 text-white drop-shadow-md"
+            >
+              Trusted Excellence in Peanut Processing
+            </motion.h2>
           </div>
         </div>
       </section>

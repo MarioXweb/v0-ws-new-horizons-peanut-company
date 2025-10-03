@@ -31,7 +31,7 @@ export default function ServicesClientPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.3 }}
-              className="text-lg text-white drop-shadow-md"
+              className="text-xl md:text-2xl text-white drop-shadow-md"
             >
               Professional peanut butter production, private label manufacturing, contract packing, and bulk ground nuts
               supply services in South Africa

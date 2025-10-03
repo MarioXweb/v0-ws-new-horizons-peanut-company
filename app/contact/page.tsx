@@ -96,7 +96,7 @@ export default function ContactPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.3 }}
-              className="text-lg text-white drop-shadow-md"
+              className="text-xl md:text-2xl text-white drop-shadow-md"
             >
               Have questions about our peanut butter manufacturing or bulk supply? We'd love to hear from you. Reach out
               using the contact information below or fill out the form.

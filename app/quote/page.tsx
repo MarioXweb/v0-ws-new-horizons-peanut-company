@@ -111,7 +111,7 @@ export default function QuotePage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.3 }}
-              className="text-lg text-white drop-shadow-md"
+              className="text-xl md:text-2xl text-white drop-shadow-md"
             >
               Get a personalized quote for our premium peanut products and services. Our sales team will respond within
               24 hours.

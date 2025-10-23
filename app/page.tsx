@@ -220,6 +220,28 @@ export default function HomePage() {
   return (
     <>
       <Head>
+        {/* Primary Meta Tags */}
+        <title>WS New Horizons | Peanut Butter Producers & Private Label Manufacturing</title>
+        <meta name="title" content="WS New Horizons | Peanut Butter Producers & Private Label Manufacturing" />
+        <meta
+          name="description"
+          content="WS New Horizons is a South African peanut butter producer specializing in private label manufacturing, roasting, blending, and packaging of premium peanut butter for brands, wholesalers, and exporters."
+        />
+        <meta
+          name="keywords"
+          content="peanut butter producers, peanut butter manufacturing, peanut butter supplier, peanut butter co-packer, private label peanut butter, bulk peanut butter, peanut butter factory South Africa, who makes peanut butter, peanut butter production"
+        />
+        <meta name="robots" content="index, follow" />
+
+        {/* Open Graph / Facebook */}
+        <meta property="og:title" content="WS New Horizons | Peanut Butter Producers & Private Label Manufacturing" />
+        <meta
+          property="og:description"
+          content="Leading South African peanut butter producers offering full production, packaging, and private label services."
+        />
+        <meta property="og:url" content="https://www.wsnh.co.za/" />
+        <meta property="og:type" content="website" />
+
         {/* Enhanced Organization and Product schemas with aggregate ratings */}
         <script
           type="application/ld+json"
@@ -794,6 +816,15 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* Hidden SEO Content - Invisible to users, visible to search engines */}
+        <div style={{ display: "none" }} aria-hidden="true">
+          <p>
+            WS New Horizons is one of South Africa's trusted peanut butter producers, offering full peanut butter
+            production, roasting, and private label manufacturing for brands, wholesalers, and retailers. We specialize
+            in creating high-quality peanut butter products tailored to your market needs.
+          </p>
+        </div>
       </main>
     </>
   )

@@ -87,21 +87,23 @@ export default function AboutClientPage() {
         </div>
       </section>
 
-      {/* Team Section */}
+      {/* Team Section - Updated with Real Photos */}
       <section className="py-16 px-6 bg-gray-50">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold text-center mb-12 text-[#7F090E]">Our Leadership</h2>
+          <h2 className="text-3xl font-bold text-center mb-12 text-[#7F090E]">Meet Our Leadership</h2>
           <div className="grid md:grid-cols-2 gap-12">
             {[
               {
                 name: "Wayne Strydom",
                 position: "Co-Founder",
                 bio: "With extensive experience in the peanut industry, Wayne brings vision and leadership to WS New Horizons.",
+                image: "/images/wayne-strydom.jpg",
               },
               {
                 name: "Sean Johnston",
                 position: "Co-Founder",
                 bio: "Sean's expertise in operations and quality control ensures that all products meet the highest standards.",
+                image: "/images/sean-johnston-updated.jpg",
               },
             ].map((member, idx) => (
               <motion.div
@@ -110,20 +112,26 @@ export default function AboutClientPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="bg-white p-8 rounded-xl shadow-md flex flex-col md:flex-row items-center md:items-start gap-6"
+                className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
               >
-                <div className="w-32 h-32 rounded-full bg-gray-200 overflow-hidden relative flex-shrink-0">
-                  <Image
-                    src={`/ceholder-svg-key-9b95j-height-128-width-128-text-.jpg?key=9b95j&height=128&width=128&text=${member.name.charAt(0)}`}
-                    alt={member.name}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold mb-1 text-center md:text-left">{member.name}</h3>
-                  <p className="text-[#7F090E] mb-3 text-center md:text-left">{member.position}</p>
-                  <p className="text-gray-600">{member.bio}</p>
+                <div className="flex flex-col items-center text-center">
+                  {/* Professional Photo */}
+                  <div className="w-48 h-48 rounded-full overflow-hidden mb-6 shadow-md ring-4 ring-[#7F090E]/10">
+                    <Image
+                      src={member.image || "/placeholder.svg"}
+                      alt={`${member.name} - ${member.position} at WS New Horizons`}
+                      width={192}
+                      height={192}
+                      className="object-cover w-full h-full"
+                    />
+                  </div>
+
+                  {/* Name and Position */}
+                  <h3 className="text-2xl font-bold mb-2 text-[#7F090E]">{member.name}</h3>
+                  <p className="text-lg text-gray-600 mb-4 font-semibold">{member.position}</p>
+
+                  {/* Bio */}
+                  <p className="text-gray-700 leading-relaxed">{member.bio}</p>
                 </div>
               </motion.div>
             ))}

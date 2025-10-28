@@ -69,8 +69,11 @@ export const metadata = {
     },
   },
   category: "Food Manufacturing",
+  icons: {
+    icon: [{ url: "/logo-google-ad.png", sizes: "512x512", type: "image/png" }],
+    apple: [{ url: "/logo-google-ad.png", sizes: "512x512", type: "image/png" }],
+  },
 
-  // Open Graph meta tags for social sharing
   openGraph: {
     type: "website",
     locale: "en_ZA",
@@ -81,22 +84,21 @@ export const metadata = {
       "We produce high-quality peanut butter, peanuts, and ground nuts, including roasting, blanching, packaging, and private label manufacturing in South Africa.",
     images: [
       {
-        url: "/images/WSNH-Logo-New-2025.jpg",
-        width: 1200,
-        height: 630,
+        url: "/logo-google-ad.png",
+        width: 512,
+        height: 512,
         alt: "WS New Horizons - Premium Peanut Butter Manufacturer & Supplier in South Africa",
-        type: "image/jpeg",
+        type: "image/png",
       },
     ],
   },
 
-  // Twitter Card meta tags
   twitter: {
     card: "summary_large_image",
     title: "Peanut Butter Supplier & Manufacturer | Private Label South Africa",
     description:
       "We produce high-quality peanut butter, peanuts, and ground nuts, including roasting, blanching, packaging, and private label manufacturing in South Africa.",
-    images: ["/images/WSNH-Logo-New-2025.jpg"],
+    images: ["/logo-google-ad.png"],
   },
 
   // Verification tags
@@ -104,11 +106,10 @@ export const metadata = {
     google: "your-google-verification-code", // Replace with actual code from Google Search Console
   },
 
-  // Additional meta tags
   other: {
     "theme-color": "#AD0C12",
     "msapplication-TileColor": "#AD0C12",
-    "msapplication-TileImage": "/images/WSNH-Logo-New-2025.jpg",
+    "msapplication-TileImage": "/logo-google-ad.png",
     "geo.region": "ZA-GT",
     "geo.placename": "Krugersdorp",
     "geo.position": "-26.123456;27.723456",
@@ -135,8 +136,8 @@ export default function RootLayout({
     description:
       "Premium peanut butter manufacturer and supplier in South Africa, specializing in private label peanut butter production, contract packing, peanut blanching, roasting, and ground nuts supply since 2016.",
     url: "https://wsnh.co.za",
-    logo: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
-    image: "https://wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+    logo: "https://wsnh.co.za/logo-google-ad.png",
+    image: "https://wsnh.co.za/logo-google-ad.png",
     foundingDate: "2016",
     address: {
       "@type": "PostalAddress",

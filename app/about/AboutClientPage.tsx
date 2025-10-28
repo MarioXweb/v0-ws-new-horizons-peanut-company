@@ -95,8 +95,8 @@ export default function AboutClientPage() {
             {[
               {
                 name: "Wayne Strydom",
-                position: "Sales Manager",
-                bio: "Wayne oversees client relations and sales operations, ensuring every partnership runs smoothly from inquiry to delivery. With years of industry experience, he focuses on building strong, long-term relationships with our customers.",
+                position: "Co-Founder",
+                bio: "Wayne's dedication to building strong client relationships and his deep understanding of the peanut industry have been instrumental in establishing WS New Horizons as a trusted partner in the market.",
                 image: "/images/wayne-strydom.jpg",
               },
               {

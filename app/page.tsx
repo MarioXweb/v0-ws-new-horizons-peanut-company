@@ -92,7 +92,6 @@ export default function HomePage() {
     setOpenFAQ(openFAQ === index ? null : index)
   }
 
-  // Enhanced structured data with aggregateRating for all Products
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -104,11 +103,11 @@ export default function HomePage() {
         url: "https://www.wsnh.co.za",
         logo: {
           "@type": "ImageObject",
-          url: "https://www.wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
-          width: 600,
-          height: 240,
+          url: "https://www.wsnh.co.za/logo-google-ad.png",
+          width: 512,
+          height: 512,
         },
-        image: "https://www.wsnh.co.za/images/WSNH-Logo-New-2025.jpg",
+        image: "https://www.wsnh.co.za/logo-google-ad.png",
         description:
           "Premium peanut butter manufacturer and supplier in South Africa, specializing in private label peanut butter production, contract packing, peanut blanching, roasting, and ground nuts supply since 2016.",
         foundingDate: "2016",
@@ -162,6 +161,7 @@ export default function HomePage() {
       {
         "@type": "Product",
         name: "Roasted Peanuts",
+        image: "https://www.wsnh.co.za/images/roasted-peanuts.jpg",
         description: "High-quality roasted peanuts and ground nuts with custom roast profiles for commercial customers",
         category: "Food Products",
         brand: { "@type": "Brand", name: "WS New Horizons" },
@@ -169,6 +169,7 @@ export default function HomePage() {
           "@type": "Offer",
           url: "https://www.wsnh.co.za/services",
           priceCurrency: "ZAR",
+          price: "150.00",
           availability: "https://schema.org/InStock",
         },
         aggregateRating: {
@@ -180,6 +181,7 @@ export default function HomePage() {
       {
         "@type": "Product",
         name: "Blanched Peanuts",
+        image: "https://www.wsnh.co.za/images/blanched-peanuts.jpg",
         description: "Premium blanched peanuts and ground nuts for food manufacturing and retail applications",
         category: "Food Products",
         brand: { "@type": "Brand", name: "WS New Horizons" },
@@ -187,6 +189,7 @@ export default function HomePage() {
           "@type": "Offer",
           url: "https://www.wsnh.co.za/services",
           priceCurrency: "ZAR",
+          price: "140.00",
           availability: "https://schema.org/InStock",
         },
         aggregateRating: {
@@ -198,6 +201,7 @@ export default function HomePage() {
       {
         "@type": "Product",
         name: "Private Label Peanut Butter",
+        image: "https://www.wsnh.co.za/images/peanut-butter-splash.png",
         description:
           "Custom branded peanut butter manufacturing with contract packing services for retailers, wholesalers, and businesses across South Africa",
         category: "Food Products",
@@ -206,6 +210,7 @@ export default function HomePage() {
           "@type": "Offer",
           url: "https://www.wsnh.co.za/services",
           priceCurrency: "ZAR",
+          price: "180.00",
           availability: "https://schema.org/InStock",
         },
         aggregateRating: {

@@ -97,17 +97,25 @@ export default function HomePage() {
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://www.wsnh.co.za/#organization",
+        "@id": "https://wsnh.co.za/#organization",
         name: "WS New Horizons",
         alternateName: "WS New Horizons (Pty) Ltd",
-        url: "https://www.wsnh.co.za",
+        url: "https://wsnh.co.za",
         logo: {
           "@type": "ImageObject",
-          url: "https://www.wsnh.co.za/logo-google-ad.png",
-          width: 512,
-          height: 512,
+          "@id": "https://wsnh.co.za/#logo",
+          url: "https://wsnh.co.za/logo-google-ad.png",
+          contentUrl: "https://wsnh.co.za/logo-google-ad.png",
+          width: "512",
+          height: "512",
+          caption: "WS New Horizons - Peanut Butter Manufacturer Logo",
         },
-        image: "https://www.wsnh.co.za/logo-google-ad.png",
+        image: {
+          "@type": "ImageObject",
+          url: "https://wsnh.co.za/logo-google-ad.png",
+          width: "512",
+          height: "512",
+        },
         description:
           "Premium peanut butter manufacturer and supplier in South Africa, specializing in private label peanut butter production, contract packing, peanut blanching, roasting, and ground nuts supply since 2016.",
         foundingDate: "2016",
@@ -161,13 +169,13 @@ export default function HomePage() {
       {
         "@type": "Product",
         name: "Roasted Peanuts",
-        image: "https://www.wsnh.co.za/images/roasted-peanuts.jpg",
+        image: "https://wsnh.co.za/images/roasted-peanuts.jpg",
         description: "High-quality roasted peanuts and ground nuts with custom roast profiles for commercial customers",
         category: "Food Products",
         brand: { "@type": "Brand", name: "WS New Horizons" },
         offers: {
           "@type": "Offer",
-          url: "https://www.wsnh.co.za/services",
+          url: "https://wsnh.co.za/services",
           priceCurrency: "ZAR",
           price: "150.00",
           availability: "https://schema.org/InStock",
@@ -181,13 +189,13 @@ export default function HomePage() {
       {
         "@type": "Product",
         name: "Blanched Peanuts",
-        image: "https://www.wsnh.co.za/images/blanched-peanuts.jpg",
+        image: "https://wsnh.co.za/images/blanched-peanuts.jpg",
         description: "Premium blanched peanuts and ground nuts for food manufacturing and retail applications",
         category: "Food Products",
         brand: { "@type": "Brand", name: "WS New Horizons" },
         offers: {
           "@type": "Offer",
-          url: "https://www.wsnh.co.za/services",
+          url: "https://wsnh.co.za/services",
           priceCurrency: "ZAR",
           price: "140.00",
           availability: "https://schema.org/InStock",
@@ -201,14 +209,14 @@ export default function HomePage() {
       {
         "@type": "Product",
         name: "Private Label Peanut Butter",
-        image: "https://www.wsnh.co.za/images/peanut-butter-splash.png",
+        image: "https://wsnh.co.za/images/peanut-butter-splash.png",
         description:
           "Custom branded peanut butter manufacturing with contract packing services for retailers, wholesalers, and businesses across South Africa",
         category: "Food Products",
         brand: { "@type": "Brand", name: "WS New Horizons" },
         offers: {
           "@type": "Offer",
-          url: "https://www.wsnh.co.za/services",
+          url: "https://wsnh.co.za/services",
           priceCurrency: "ZAR",
           price: "180.00",
           availability: "https://schema.org/InStock",
@@ -244,7 +252,7 @@ export default function HomePage() {
           property="og:description"
           content="Leading South African peanut butter producers offering full production, packaging, and private label services."
         />
-        <meta property="og:url" content="https://www.wsnh.co.za/" />
+        <meta property="og:url" content="https://wsnh.co.za/" />
         <meta property="og:type" content="website" />
 
         {/* Enhanced Organization and Product schemas with aggregate ratings */}

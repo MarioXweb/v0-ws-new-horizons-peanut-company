@@ -71,14 +71,14 @@ export const metadata = {
   category: "Food Manufacturing",
   icons: {
     icon: [
-      { url: "/logo-google-ad.png", sizes: "512x512", type: "image/png" },
-      { url: "https://wsnh.co.za/logo-google-ad.png", sizes: "512x512", type: "image/png" },
+      { url: "/favicon.png", sizes: "512x512", type: "image/png" },
+      { url: "https://wsnh.co.za/favicon.png", sizes: "512x512", type: "image/png" },
     ],
     apple: [
-      { url: "/logo-google-ad.png", sizes: "512x512", type: "image/png" },
-      { url: "https://wsnh.co.za/logo-google-ad.png", sizes: "512x512", type: "image/png" },
+      { url: "/favicon.png", sizes: "512x512", type: "image/png" },
+      { url: "https://wsnh.co.za/favicon.png", sizes: "512x512", type: "image/png" },
     ],
-    shortcut: [{ url: "/logo-google-ad.png", type: "image/png" }],
+    shortcut: [{ url: "/favicon.png", type: "image/png" }],
   },
 
   openGraph: {
@@ -91,7 +91,7 @@ export const metadata = {
       "We produce high-quality peanut butter, peanuts, and ground nuts, including roasting, blanching, packaging, and private label manufacturing in South Africa.",
     images: [
       {
-        url: "https://wsnh.co.za/logo-google-ad.png",
+        url: "https://wsnh.co.za/favicon.png",
         width: 512,
         height: 512,
         alt: "WS New Horizons - Premium Peanut Butter Manufacturer & Supplier in South Africa",
@@ -105,7 +105,7 @@ export const metadata = {
     title: "Peanut Butter Supplier & Manufacturer | Private Label South Africa",
     description:
       "We produce high-quality peanut butter, peanuts, and ground nuts, including roasting, blanching, packaging, and private label manufacturing in South Africa.",
-    images: ["https://wsnh.co.za/logo-google-ad.png"],
+    images: ["https://wsnh.co.za/favicon.png"],
   },
 
   // Verification tags
@@ -116,7 +116,7 @@ export const metadata = {
   other: {
     "theme-color": "#AD0C12",
     "msapplication-TileColor": "#AD0C12",
-    "msapplication-TileImage": "/logo-google-ad.png",
+    "msapplication-TileImage": "/favicon.png",
     "geo.region": "ZA-GT",
     "geo.placename": "Krugersdorp",
     "geo.position": "-26.123456;27.723456",
@@ -146,8 +146,8 @@ export default function RootLayout({
     logo: {
       "@type": "ImageObject",
       "@id": "https://wsnh.co.za/#logo",
-      url: "https://wsnh.co.za/logo-google-ad.png",
-      contentUrl: "https://wsnh.co.za/logo-google-ad.png",
+      url: "https://wsnh.co.za/favicon.png",
+      contentUrl: "https://wsnh.co.za/favicon.png",
       width: "512",
       height: "512",
       caption: "WS New Horizons - Peanut Butter Manufacturer Logo",
@@ -155,7 +155,7 @@ export default function RootLayout({
     image: {
       "@type": "ImageObject",
       "@id": "https://wsnh.co.za/#image",
-      url: "https://wsnh.co.za/logo-google-ad.png",
+      url: "https://wsnh.co.za/favicon.png",
       width: "512",
       height: "512",
     },
@@ -287,9 +287,9 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="icon" type="image/png" href="/logo-google-ad.png" sizes="512x512" />
-        <link rel="apple-touch-icon" href="/logo-google-ad.png" />
-        <link rel="shortcut icon" href="/logo-google-ad.png" />
+        <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+        <link rel="apple-touch-icon" href="/favicon.png" />
+        <link rel="shortcut icon" href="/favicon.png" />
       </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

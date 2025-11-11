@@ -104,15 +104,15 @@ export default function HomePage() {
         logo: {
           "@type": "ImageObject",
           "@id": "https://wsnh.co.za/#logo",
-          url: "https://wsnh.co.za/logo-google-ad.png",
-          contentUrl: "https://wsnh.co.za/logo-google-ad.png",
+          url: "https://wsnh.co.za/favicon.png",
+          contentUrl: "https://wsnh.co.za/favicon.png",
           width: "512",
           height: "512",
           caption: "WS New Horizons - Peanut Butter Manufacturer Logo",
         },
         image: {
           "@type": "ImageObject",
-          url: "https://wsnh.co.za/logo-google-ad.png",
+          url: "https://wsnh.co.za/favicon.png",
           width: "512",
           height: "512",
         },
@@ -730,7 +730,7 @@ export default function HomePage() {
                 </button>
                 <h3 className="text-lg font-semibold mb-2">General Info</h3>
                 <button
-                  onClick={() => window.open("tel:0106016084", "_blank")}
+                  onClick={handleEmailClick}
                   className="text-white hover:text-blue-200 transition-colors underline"
                 >
                   010 601 6084

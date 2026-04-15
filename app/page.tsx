@@ -27,7 +27,7 @@ export default function HomePage() {
   }, [certControls, certInView])
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/27833903116", "_blank")
+    window.open("https://wa.me/27824478404", "_blank")
   }
 
   const handleEmailClick = () => {
@@ -145,7 +145,7 @@ export default function HomePage() {
           },
           {
             "@type": "ContactPoint",
-            telephone: "+27-83-390-3116",
+            telephone: "+27-82-447-8404",
             contactType: "sales",
             email: "sales@wsnh.co.za",
             availableLanguage: ["English"],
@@ -153,18 +153,11 @@ export default function HomePage() {
           },
         ],
         sameAs: ["https://www.facebook.com/profile.php?id=61581391975801"],
-        founder: [
-          {
-            "@type": "Person",
-            name: "Wayne Strydom",
-            jobTitle: "Co-Founder",
-          },
-          {
-            "@type": "Person",
-            name: "Sean Johnston",
-            jobTitle: "Co-Founder",
-          },
-        ],
+        founder: {
+          "@type": "Person",
+          name: "Sean Johnston",
+          jobTitle: "Founder",
+        },
       },
       {
         "@type": "Product",

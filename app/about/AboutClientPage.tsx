@@ -50,38 +50,38 @@ export default function AboutClientPage() {
           >
             <p className="text-lg leading-relaxed mb-6">
               Since our establishment in 2016, WS New Horizons (Pty) Ltd has grown into a trusted name in the peanut
-              industry, offering premium peanut blanching, roasting, trading, and most recently, peanut butter
+              industry, offering premium peanut blanching, roasting, trading, and state-of-the-art peanut butter
               production.
             </p>
 
             <p className="text-lg leading-relaxed mb-6">
-              Driven by a passion for excellence and innovation, we've proudly expanded our operations to include a
-              state-of-the-art peanut butter processing plant, enabling us to deliver high-quality, locally produced
-              peanut butter products to meet growing demand.
+              Driven by a passion for excellence and innovation, we have expanded our operations to include a high-tech
+              processing plant, enabling us to deliver premium, locally produced peanut butter that meets the highest
+              market demands.
             </p>
 
             <p className="text-lg leading-relaxed mb-6">
-              Founded by friends and business partners Wayne Strydom and Sean Johnston, WS New Horizons is built on
-              strong values, trust, and a shared vision. Our small but dedicated team is committed to delivering
-              outstanding service and consistent quality, ensuring every product that leaves our facility meets the
-              highest standards.
+              Founded by Sean Johnston, WS New Horizons is built on strong values, trust, and a clear vision for the
+              future. Under Sean's leadership, our dedicated team is committed to delivering outstanding service and
+              consistent quality, ensuring every product that leaves our facility meets the highest standards of
+              excellence.
             </p>
 
             <p className="text-lg leading-relaxed mb-6">
               To uphold the safety and integrity of our products, we maintain an onsite laboratory capable of testing
-              for Aflatoxins, Free Fatty Acid (FFA) content, and Peroxide Values, ensuring strict quality control
-              throughout the production process.
+              for Aflatoxins, Free Fatty Acid (FFA) content, and Peroxide Values. This ensures strict quality control
+              throughout every stage of the production process.
             </p>
 
             <p className="text-lg leading-relaxed mb-6">
-              As part of our unwavering commitment to food safety, quality, and consumer trust, our facility is
-              certified under FSSC 22000 Version 6. We are also Kosher and Halaal certified, meeting the diverse dietary
-              and cultural needs of our valued customers.
+              As part of our unwavering commitment to food safety and consumer trust, our facility is certified under
+              FSSC 22000 Version 6. We are also Kosher and Halaal certified, meeting the diverse dietary and cultural
+              needs of our valued customers.
             </p>
 
             <p className="text-lg leading-relaxed">
-              Whether you're looking for expertly processed peanuts or premium peanut butter products, WS New Horizons
-              is your reliable partner in the industry.
+              Whether you're looking for expertly processed peanuts or premium private-label peanut butter, WS New
+              Horizons is your reliable partner in the industry.
             </p>
           </motion.div>
         </div>
@@ -91,18 +91,12 @@ export default function AboutClientPage() {
       <section className="py-16 px-6 bg-gray-50">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-center mb-12 text-[#7F090E]">Meet Our Leadership</h2>
-          <div className="grid md:grid-cols-2 gap-12">
+          <div className="flex justify-center">
             {[
               {
-                name: "Wayne Strydom",
-                position: "Co-Founder",
-                bio: "Wayne's dedication to building strong client relationships and his deep understanding of the peanut industry have been instrumental in establishing WS New Horizons as a trusted partner in the market.",
-                image: "/images/wayne-strydom.jpg",
-              },
-              {
                 name: "Sean Johnston",
-                position: "Co-Founder",
-                bio: "Sean's expertise in operations and quality control ensures that all products meet the highest standards.",
+                position: "Founder",
+                bio: "Sean's expertise in operations, quality control, and strategic leadership drives WS New Horizons forward. His commitment to excellence ensures that all products meet the highest standards, while his vision continues to expand the company's capabilities in peanut butter manufacturing and supply.",
                 image: "/images/sean-johnston-updated.jpg",
               },
             ].map((member, idx) => (

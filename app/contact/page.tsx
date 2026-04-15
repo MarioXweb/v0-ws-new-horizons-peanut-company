@@ -15,7 +15,7 @@ export default function ContactPage() {
   const [formStatus, setFormStatus] = useState<null | { success: boolean; message: string }>(null)
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/27833903116", "_blank")
+    window.open("https://wa.me/27824478404", "_blank")
   }
 
   const handleEmailClick = () => {
@@ -167,7 +167,7 @@ export default function ContactPage() {
                           onClick={handleWhatsAppClick}
                           className="text-[#AD0C12] hover:text-[#8A0A0F] transition-colors duration-300 hover:underline flex items-center group"
                         >
-                          083 390 3116 (WhatsApp)
+                          082 447 8404 (WhatsApp)
                           <ExternalLink className="h-4 w-4 ml-2 opacity-0 group-hover:opacity-100 transition-opacity" />
                         </button>
                       </div>

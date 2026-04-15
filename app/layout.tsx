@@ -188,18 +188,11 @@ export default function RootLayout({
         availableLanguage: "English",
       },
     ],
-    founder: [
-      {
-        "@type": "Person",
-        name: "Wayne Strydom",
-        jobTitle: "Co-Founder",
-      },
-      {
-        "@type": "Person",
-        name: "Sean Johnston",
-        jobTitle: "Co-Founder",
-      },
-    ],
+    founder: {
+      "@type": "Person",
+      name: "Sean Johnston",
+      jobTitle: "Founder",
+    },
     areaServed: {
       "@type": "Country",
       name: "South Africa",

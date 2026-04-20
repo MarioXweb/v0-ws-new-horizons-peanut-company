@@ -5,7 +5,7 @@ import { Facebook, Mail, Phone, MapPin } from "lucide-react"
 
 export function Footer() {
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/27824478404", "_blank")
+    window.open("https://wa.me/27619349129", "_blank")
   }
 
   const handleSalesEmailClick = () => {

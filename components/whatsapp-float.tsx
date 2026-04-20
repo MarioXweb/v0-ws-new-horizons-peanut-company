@@ -7,7 +7,7 @@ export function WhatsAppFloat() {
   const [isHovered, setIsHovered] = useState(false)
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/27824478404", "_blank")
+    window.open("https://wa.me/27619349129", "_blank")
   }
 
   return (

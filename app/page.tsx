@@ -27,7 +27,7 @@ export default function HomePage() {
   }, [certControls, certInView])
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/27824478404", "_blank")
+    window.open("https://wa.me/27619349129", "_blank")
   }
 
   const handleEmailClick = () => {
@@ -145,7 +145,7 @@ export default function HomePage() {
           },
           {
             "@type": "ContactPoint",
-            telephone: "+27-82-447-8404",
+            telephone: "+27-61-934-9129",
             contactType: "sales",
             email: "sales@wsnh.co.za",
             availableLanguage: ["English"],

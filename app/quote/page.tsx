@@ -328,12 +328,12 @@ export default function QuotePage() {
                   <div>
                     <h4 className="font-semibold text-gray-800">WhatsApp</h4>
                     <a
-                      href="https://wa.me/27824478404"
+                      href="https://wa.me/27619349129"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-[#AD0C12] hover:text-[#8A0A0F] transition-colors"
                     >
-                      082 447 8404
+                      061 934 9129
                     </a>
                   </div>
                 </div>

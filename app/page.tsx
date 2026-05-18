@@ -7,7 +7,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { MapPin, ArrowRight, Mail, ChevronDown, ChevronUp, Phone } from "lucide-react"
 import { useInView } from "react-intersection-observer"
-import Head from "next/head"
+import Script from "next/script"
 
 export default function HomePage() {
   const [openFAQ, setOpenFAQ] = useState<number | null>(null)
@@ -225,37 +225,14 @@ export default function HomePage() {
 
   return (
     <>
-      <Head>
-        {/* Primary Meta Tags */}
-        <title>WS New Horizons | Peanut Butter Producers & Private Label Manufacturing</title>
-        <meta name="title" content="WS New Horizons | Peanut Butter Producers & Private Label Manufacturing" />
-        <meta
-          name="description"
-          content="WS New Horizons is a South African peanut butter producer specializing in private label manufacturing, roasting, blending, and packaging of premium peanut butter for brands, wholesalers, and exporters."
-        />
-        <meta
-          name="keywords"
-          content="peanut butter producers, peanut butter manufacturing, peanut butter supplier, peanut butter co-packer, private label peanut butter, bulk peanut butter, peanut butter factory South Africa, who makes peanut butter, peanut butter production"
-        />
-        <meta name="robots" content="index, follow" />
-
-        {/* Open Graph / Facebook */}
-        <meta property="og:title" content="WS New Horizons | Peanut Butter Producers & Private Label Manufacturing" />
-        <meta
-          property="og:description"
-          content="Leading South African peanut butter producers offering full production, packaging, and private label services."
-        />
-        <meta property="og:url" content="https://wsnh.co.za/" />
-        <meta property="og:type" content="website" />
-
-        {/* Enhanced Organization and Product schemas with aggregate ratings */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(structuredData),
-          }}
-        />
-      </Head>
+      {/* Enhanced Organization and Product schemas with aggregate ratings */}
+      <Script
+        id="structured-data"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData),
+        }}
+      />
 
       <main className="font-sans text-gray-900">
         {/* Hero Banner */}

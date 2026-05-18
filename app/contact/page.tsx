@@ -30,6 +30,10 @@ export default function ContactPage() {
     window.open("https://www.google.com/maps/dir//10+Nicholls+Street,+Chamdor,+Krugersdorp", "_blank")
   }
 
+  const handleBallitoAddressClick = () => {
+    window.open("https://www.google.com/maps/dir//Office+A8,+59+Basil+Hulett+Drive,+Salt+Rock,+Ballito,+4391", "_blank")
+  }
+
   const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setIsSubmitting(true)
@@ -114,20 +118,37 @@ export default function ContactPage() {
 
               {/* Contact Cards */}
               <div className="space-y-6">
-                {/* Address Card */}
+                {/* Our Offices Card */}
                 <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
                   <div className="flex items-start">
                     <MapPin className="h-6 w-6 text-[#AD0C12] mr-4 mt-1 flex-shrink-0" />
                     <div className="flex-1">
-                      <h3 className="font-semibold text-lg mb-2">Our Location</h3>
-                      <button
-                        onClick={handleAddressClick}
-                        className="text-[#AD0C12] hover:text-[#8A0A0F] transition-colors duration-300 hover:underline flex items-center group text-left"
-                      >
-                        10 Nicholls Street, Chamdor, Krugersdorp
-                        <ExternalLink className="h-4 w-4 ml-2 opacity-0 group-hover:opacity-100 transition-opacity" />
-                      </button>
-                      <p className="text-gray-500 text-sm mt-1">Click for directions</p>
+                      <h3 className="font-semibold text-lg mb-4">Our Offices</h3>
+                      <div className="space-y-4">
+                        {/* Main Office & Factory */}
+                        <div>
+                          <p className="font-medium text-gray-800 text-sm mb-1">Main Office & Factory:</p>
+                          <button
+                            onClick={handleAddressClick}
+                            className="text-[#AD0C12] hover:text-[#8A0A0F] transition-colors duration-300 hover:underline flex items-center group text-left text-sm"
+                          >
+                            10 Nicholls Street, Chamdor, Krugersdorp
+                            <ExternalLink className="h-4 w-4 ml-2 opacity-0 group-hover:opacity-100 transition-opacity" />
+                          </button>
+                        </div>
+                        {/* Durban Ballito Office */}
+                        <div>
+                          <p className="font-medium text-gray-800 text-sm mb-1">Durban Ballito Office:</p>
+                          <button
+                            onClick={handleBallitoAddressClick}
+                            className="text-[#AD0C12] hover:text-[#8A0A0F] transition-colors duration-300 hover:underline flex items-center group text-left text-sm"
+                          >
+                            Office A8, 59 Basil Hulett Drive, Salt Rock, Ballito, 4391
+                            <ExternalLink className="h-4 w-4 ml-2 opacity-0 group-hover:opacity-100 transition-opacity" />
+                          </button>
+                        </div>
+                      </div>
+                      <p className="text-gray-500 text-sm mt-3">Click for directions</p>
                     </div>
                   </div>
                 </div>

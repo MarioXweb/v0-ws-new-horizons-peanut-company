@@ -269,6 +269,28 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* Bulk Peanuts SEO Section */}
+        <section className="py-20 px-6 bg-gray-50">
+          <div className="max-w-4xl mx-auto text-center">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+            >
+              <h2 className="text-3xl md:text-4xl font-bold mb-8 text-[#AD0C12]">
+                Looking for Who Sells Roasted or Blanched Peanuts in Bulk?
+              </h2>
+              <p className="text-lg md:text-xl leading-relaxed text-gray-700">
+                WS New Horizons is South Africa&apos;s trusted choice for commercial food manufacturers wondering who
+                sells roasted peanuts in bulk or who sells blanched peanuts in bulk. From our FSSC 22000-certified
+                facility in Gauteng, we provide high-capacity bulk raw material supply alongside expert contract
+                sorting, blanching, and roasting services tailored for industrial clients nationwide.
+              </p>
+            </motion.div>
+          </div>
+        </section>
+
         {/* About Preview Section */}
         <section className="py-20 px-6 bg-white">
           <div className="max-w-4xl mx-auto text-center">
